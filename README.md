@@ -1,5 +1,6 @@
 # ENV3040C-Final-Project
-Reef structure and community respiration
+Habitat Complexity and Community Respiration on Coral Reefs
+
 Hypothesis: Across reef plots, patch volume explains more of the variation in community respiration than rugosity does.
 
 Run the script from the folder containing data.csv
